@@ -1,0 +1,28 @@
+body {
+    max-width: 760px;
+    margin: 3rem auto;
+    padding: 0 1rem;
+    font-family: system-ui, sans-serif;
+    background: #eaf3ef;
+    color:#173a32;
+}
+
+h1{
+    font-size: 2.5rem;
+}
+
+.episodio{
+    margin-bottom: 1rem;
+    padding: 1.25rem;
+    background: whitesmoke;
+    border-left: 5px solid rgba(9, 238, 123, 0.856);
+    border-radius: 12px;
+}
+
+.episodio h3 {
+    margin-top: 0;
+}
+
+.episodio audio {
+    width: 100%;
+}
